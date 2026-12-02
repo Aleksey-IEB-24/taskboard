@@ -1,0 +1,1 @@
+{% extends 'boards/base.html' %}{% block content %}<div class="panel formbox"><h1>{{ heading }}</h1><form method="post">{% csrf_token %}{{ form.as_p }}<button>Сохранить</button> {% if board %}<a href="{% url 'board' board.pk %}">Отмена</a>{% else %}<a href="{% url 'home' %}">Отмена</a>{% endif %}</form></div>{% endblock %}

@@ -1,0 +1,1 @@
+{% extends 'boards/base.html' %}{% block content %}<div class="panel formbox"><h1>Вход в TaskBoard</h1><p class="muted">Используй учетную запись, созданную в Django.</p><form method="post">{% csrf_token %}{{ form.as_p }}<input type="hidden" name="next" value="{{ next }}"><button>Войти</button></form></div>{% endblock %}
